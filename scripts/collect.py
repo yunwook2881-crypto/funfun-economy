@@ -184,7 +184,7 @@ def collect(url, ref_dir, ref_id):
     cleanup(output_dir)
 
     rel_path = os.path.relpath(output_dir, ROOT_DIR)
-    print(f"\n✓ 완료! → {rel_path}/")
+    print(f"\n[완료] → {rel_path}/")
     for f_name in sorted(os.listdir(output_dir)):
         size = os.path.getsize(os.path.join(output_dir, f_name))
         print(f"  {f_name} ({size:,} bytes)")
